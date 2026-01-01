@@ -1,0 +1,18 @@
+
+h1{
+    color: #000;
+}
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 20px;
+  background: linear-gradient(to top right,rgb(17, 33, 17) ,rgb(99, 99, 124));
+  transition: all .6s;
+}
+button:hover{
+    transform: scale(1.2);
+    background: rgb(23, 77, 23);
+    color: white;
+}
